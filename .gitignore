@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+
+# OS
+.DS_Store
+
+# Data folder
+data/
+
+# Logs
+*.log
+
+# Editor
+.idea/
+.vscode/
+
+# FastAPI build artifacts
+*.db
